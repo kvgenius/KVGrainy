@@ -41,9 +41,9 @@ There is no linter or formatter configured in this repo.
 
 `requirements.txt` installs `visual-assault-tkinter` directly from a GitHub
 subdirectory, pinned to a released tag (per
-[KVG_Standards/themes-versioning.md](https://github.com/gerp93/KVG_Standards/blob/main/themes-versioning.md) —
+[KVG_Standards/themes-versioning.md](https://github.com/kvgenius/KVG_Standards/blob/main/themes-versioning.md) —
 never `@main`):
-`git+https://github.com/gerp93/VisualAssault.git@v0.2.0#subdirectory=packages/tkinter`.
+`git+https://github.com/kvgenius/VisualAssault.git@v0.2.0#subdirectory=packages/tkinter`.
 There is no PyPI package for it. Bumping the pinned version is a one-line,
 standalone commit — see that doc.
 
@@ -130,7 +130,7 @@ fine-tune — runs on a background `Thread` and posts results back via
 touched from the main thread.
 
 **`theming.py`** applies color themes from the separate
-[VisualAssault](https://github.com/gerp93/VisualAssault) project. It forces
+[VisualAssault](https://github.com/kvgenius/VisualAssault) project. It forces
 `ttk.Style` to the `clam` base theme (the only one that reliably honors
 custom background/foreground overrides cross-platform) and manually restyles
 raw `tk.Text`/`tk.Menu` widgets, since ttk styling doesn't reach them.
@@ -171,7 +171,7 @@ regardless of content.
 
 ## Standards
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 for theming, release/CI, self-update, licensing, logo & branding, release
 notes, `VERSION_BUMP.md`, and `TODO.md` conventions. See that repo's
 `README.md` and `REPO_SCOPE.md` (KVGrainy's row) for the current standards

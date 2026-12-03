@@ -46,7 +46,7 @@ true on the live site.
 > Squoosh or TinyPNG on a proper image set, and I've only tested Chromium. Feedback on pictures it handles badly is the most
 > useful thing you can send.
 >
-> Code (AGPL-3.0): https://github.com/gerp93/KVGrainy · Try it: [url]
+> Code (AGPL-3.0): https://github.com/kvgenius/KVGrainy · Try it: [url]
 
 (Fill the bracketed parts from the real benchmark. Do not post it with the placeholder left in.)
 

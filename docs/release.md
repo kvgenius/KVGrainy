@@ -88,7 +88,7 @@ above already works for the first tagged release.
 `scripts/packaging.py` (tested in `tests/test_packaging.py`) writes manifests with the SHA-256 of the
 exact installers and the workflow attaches them to each release:
 
-- `kvgrainy.scoop.json`: `scoop install https://github.com/gerp93/KVGrainy/releases/latest/download/kvgrainy.scoop.json`
+- `kvgrainy.scoop.json`: `scoop install https://github.com/kvgenius/KVGrainy/releases/latest/download/kvgrainy.scoop.json`
   works without a bucket. Not run against a real Scoop yet; the NSIS silent-install script is the part to check.
 - `gerp93.KVGrainy*.yaml`: winget manifests. The first version must be submitted to
   `microsoft/winget-pkgs` by hand (`wingetcreate` or a PR); after that, with `WINGET_TOKEN` set, the
